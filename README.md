@@ -1,7 +1,7 @@
 # Dino Belvo Bridge
 
 Public OAuth client metadata (CIMD) and authorization return page for the
-Dino Belvo Bridge, a read-only bridge to Belvo Panorama used by Vinicius's
+Dino Belvo Bridge, a read-only bridge to Belvo Panorama used by a
 personal assistant.
 
 - `client.json` — public client metadata document. Contains no secrets,
