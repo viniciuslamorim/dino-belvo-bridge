@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dino Belvo Bridge — Retorno</title>
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;background:#0b0f0c;color:#e8f0e9;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;padding:20px;box-sizing:border-box}
+  .card{max-width:520px;width:100%;background:#14201a;border:1px solid #26402f;border-radius:16px;padding:28px}
+  h1{font-size:20px;margin:0 0 8px}
+  p{color:#b7c9bb;line-height:1.5}
+  code{display:block;background:#0b0f0c;border:1px solid #26402f;border-radius:10px;padding:14px;font-size:15px;word-break:break-all;margin:14px 0}
+  button{background:#2f9e5f;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:15px;cursor:pointer}
+  .muted{font-size:13px;color:#7d927f}
+</style>
+</head>
+<body>
+<div class="card" id="app">
+  <h1>🦖 Dino Belvo Bridge</h1>
+  <p id="msg">Esta é a página de retorno da ponte entre o Dino e a Belvo Panorama. Ela só mostra, nesta tela, o código que a Belvo enviou no endereço — não envia nem guarda nada.</p>
+</div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var code = q.get('code'), state = q.get('state');
+  if (code) {
+    var app = document.getElementById('app');
+    app.innerHTML = '<h1>🦖 Autorização recebida</h1>' +
+      '<p>Conta: <strong>' + (state || '') + '</strong></p>' +
+      '<p>Volte ao chat e avise o Dino que terminou. Se ele pedir o código, é este:</p>' +
+      '<code id="c">' + code + '</code>' +
+      '<button onclick="navigator.clipboard.writeText(document.getElementById(\'c\').textContent)">Copiar código</button>' +
+      '<p class="muted">Este código é de uso único, dura poucos minutos e só funciona junto com a chave secreta que só o Dino tem.</p>';
+  }
+</script>
+</body>
+</html>

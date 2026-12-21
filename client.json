@@ -1,0 +1,10 @@
+{
+  "client_id": "https://viniciuslamorim.github.io/dino-belvo-bridge/client.json",
+  "client_name": "Dino Belvo Bridge",
+  "redirect_uris": ["https://viniciuslamorim.github.io/dino-belvo-bridge/"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email offline_access",
+  "application_type": "web"
+}
